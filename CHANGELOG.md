@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.3.9] - 2026-12-19
+
+### 💼 Other
+
+- *(cpython)* Bump to v3.14.11
+
 ## [0.3.8] - 2026-11-25
 
 ### 💼 Other
